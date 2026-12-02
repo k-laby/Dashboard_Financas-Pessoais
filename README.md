@@ -1,0 +1,1 @@
+Trata-se de Dashboard que aprendi durante video treinamento no youtube "Dashboard de Finanças Pessoais 100% no Excel [DOWNLOAD GRATUITO] ministrado pelo professor [nome do professor] empresa HashtagTreinamentos.
